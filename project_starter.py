@@ -1160,7 +1160,7 @@ class OrchestratorAgent:
     #             f"Analyze the current financial and inventory data. {message}"
     #         )
 
-    #         return f"📊 Analytics Summary:\n{response}"
+    #         return f"Analytics Summary:\n{response}"
 
     #     # === STEP 2: Handle inventory check requests ===
 
@@ -1168,7 +1168,7 @@ class OrchestratorAgent:
     #         response = self.inventory_agent.run(
     #             f"Check and report inventory status for the requested items. {message}"
     #         )
-    #         return f"📦 Inventory Check:\n{response}"
+    #         return f"Inventory Check:\n{response}"
 
     #     # === STEP 3: Handle quotation requests ===
 
@@ -1176,7 +1176,7 @@ class OrchestratorAgent:
     #         response = self.quoting_agent.run(
     #             f"Generate a detailed quote for this request: {message}"
     #         )
-    #         return f"💰 Quote Response:\n{response}"
+    #         return f"Quote Response:\n{response}"
 
     #     # === STEP 4: Handle order finalization or payment ===
 
@@ -1184,7 +1184,7 @@ class OrchestratorAgent:
     #         response = self.transaction_agent.run(
     #             f"Finalize and record a sales transaction based on this request: {message}"
     #         )
-    #         return f"🧾 Transaction Complete:\n{response}"
+    #         return f"Transaction Complete:\n{response}"
 
     #     # === STEP 5: Default fallback ===
 
@@ -1192,7 +1192,7 @@ class OrchestratorAgent:
     #         response = self.quoting_agent.run(
     #             f"The request is ambiguous. Try interpreting it and provide either a quote or availability update: {message}"
     #         )
-    #         return f"🤖 Default Response:\n{response}"
+    #         return f"Default Response:\n{response}"
 
     # def handle_quote_request(self, message: str):
     #     # item, qty = "A4 Paper", 1500  # TODO: parse dynamically
@@ -1205,7 +1205,7 @@ class OrchestratorAgent:
     #         )
 
     #     # return f"Inventory → {inventory_info}\nQuote → {quote_info}"
-    #     return f"💰 Quote Response:\n{response}"
+    #     return f"Quote Response:\n{response}"
 
     # def handle_order_request(self, message: str):
     #     # item, qty, price = "A4 Paper", 1500, 0.04
@@ -1224,7 +1224,7 @@ class OrchestratorAgent:
     #     response = self.inventory_agent.run(
     #     f"Check inventory and availability for the requested items. {message}")
     
-    #     return f"📦 Inventory Check:\n{response}"
+    #     return f"Inventory Check:\n{response}"
 
 # def run_test_scenarios():
 
